@@ -1,2 +1,2 @@
 # Simulador-Estequiometrico-3D
-Este repositório tem como objetivo armazenar as versões mais recentes do software.
+Para rodar o projeto, é necessário instalar o Unity no computador e abrir a pasta no Unity Hub, não é necessário login, basta clicar no botão "play", depois digitar a quantidade de cada reagente e iniciar a simulação.
